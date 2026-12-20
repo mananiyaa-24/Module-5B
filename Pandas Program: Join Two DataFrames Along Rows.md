@@ -18,8 +18,14 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
-Add code here
+<img width="627" height="407" alt="image" src="https://github.com/user-attachments/assets/f84a1865-bb33-4ca6-a90f-0b05c4c389d0" />
+<img width="692" height="436" alt="image" src="https://github.com/user-attachments/assets/96c97b97-251a-4f4c-aaf2-9d1b32a9a2af" />
+
+
 
 ## Output
+<img width="592" height="337" alt="image" src="https://github.com/user-attachments/assets/28325e88-4ec7-440a-a6a3-418b1006f5d2" />
+
 
 ## Result
+Thus, the Pandas program to create a DataFrame from a dictionary and display it with custom index labels was written and executed successfully.
